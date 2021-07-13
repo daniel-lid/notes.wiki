@@ -7,8 +7,10 @@
           conditionC -- YES --> printA[输出A]
           conditionC -- NO --> printC[输出C]
           conditionB -- YES --> printB[输出B]
-          conditionB -- NO --> printC[输出C]
+          conditionB -- NO --> printC[输出C]1. 1. > 1. `* 1. > 
+***
+`
           printA --> stop[结束]
           printC --> stop
           printB --> stop
-    ```
+    `````****``
